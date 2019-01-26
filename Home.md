@@ -1,0 +1,37 @@
+# Program Words
+
+Když se moje dcera začala ve škole učit angličtinu, tak jsem pro ní vyrobil jednoduchý slovníček, ve kterém si zadává slovíčka a zařazuje si je do různých kategorií. Slovník pro každé slovíčko nebo větu stáhne z Googlu správnou výslovnost. Dcera je tak v učení slovíček zcela soběstačná.
+
+Třeba ten slovník pomůže i někomu dalšímu :smile:.
+
+## 1. Jak aplikaci Words stáhnout a nainstalovat
+
+Program Words je program napsaný v Javě a běží na následujících operačních systémech:
+
+* MS Windows
+* Linux
+* MAC OS
+
+Aby bylo možné na počítači Words spustit tak je nutné nainstalovat Java Runtime.
+
+### 1.1 Stažení a nainstalování Java Runtime
+
+Pokud na počítači Java Runtime nemáte už nainstalovaný, tak jej můžete stáhnout ze stránky firmy Oracle [zde](https://www.oracle.com/technetwork/java/javase/jre8-downloads-2133155.html). Nejprve v horní části na stránce zaškrtněte volbu __Accept License Agreement__ a pak vyberte verzi pro váš operační systém. Například pokud máte počítač s operačním systémem MS Windows, tak vyberete __jre-8u201-windows-x64.exe__. Po stažení Java Runtime spusťte instalaci a postupujte dle instrukcí.
+
+### 1.2 Stažení programu Words
+
+Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout aplikaci Words. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.3.0-RELEASE.jar__. Na disku počítače vytvořte adresář __Words__ a do něj nakopírujte stažený soubor __Words-1.3.0-RELEASE.jar__.
+
+### 1.3 První spuštění programu
+
+Program nyní spustíte poklepáním myší na soubor __Words-1.3.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
+
+Při prvním spuštění se na obrazovce se objeví dialog, který vás požádá o výběr jazyka pro který budete chtít stahovat výslovnost. Vyberte například __English (United Kingdom)__. Pokaždé když zadáte do slovníku nové slovíčko, tak pro něj slovník bude hledat anglickou výslovnost.
+
+Následně se objeví hlavní okno slovníku, který zatím neobsahuje žádná slovíčka. Abyste zadali nové slovíčko, tak zvolte v levé horní části menu __Word__ a v roletovém menu vyberte __Add...__. Objeví se dialog pro zadání nového slovíčka. Do pole __Native word__ zadejte české slovo a do pole __Foreign word__ zadejte anglické slovíčko. Poté zvolte __Add Category...__ a vytvořte novou kategorii (například Lekce 1). Nakonec potvrďte tlačítkem __OK__. Program vás upozorní, že pro nové slovíčko nemá výslovnost a zeptá se zda jí má stáhnout. Potvrďte volbou __yes__. 
+
+Tímto způsobem můžete zadávat další slovíčka a řadit je do různých kategorií.
+
+## 2. Kontakt
+
+Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové adrese [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).
