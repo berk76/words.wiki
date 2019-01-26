@@ -16,7 +16,7 @@ Aby bylo možné na počítači Words spustit tak je nutné nainstalovat Java Ru
 
 ### 1.1 Stažení a nainstalování Java Runtime
 
-Pokud na počítači Java Runtime nemáte už nainstalovaný, tak jej můžete stáhnout ze stránky firmy Oracle [zde](https://www.oracle.com/technetwork/java/javase/jre8-downloads-2133155.html). Nejprve v horní části na stránce zaškrtněte volbu __Accept License Agreement__ a pak vyberte verzi pro váš operační systém. Například pokud máte počítač s operačním systémem MS Windows, tak vyberete __jre-8u201-windows-x64.exe__. Po stažení Java Runtime spusťte instalaci a postupujte dle instrukcí.
+Pokud na počítači Java Runtime :coffee: nemáte už nainstalovaný, tak jej můžete stáhnout ze stránky firmy Oracle [zde](https://www.oracle.com/technetwork/java/javase/jre8-downloads-2133155.html). Nejprve v horní části na stránce zaškrtněte volbu __Accept License Agreement__ a pak vyberte verzi pro váš operační systém. Například pokud máte počítač s operačním systémem MS Windows, tak vyberete __jre-8u201-windows-x64.exe__. Po stažení Java Runtime spusťte instalaci a postupujte dle instrukcí.
 
 ### 1.2 Stažení programu Words
 
@@ -26,7 +26,7 @@ Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout a
 
 ### 2.1 První spuštění programu
 
-Program nyní spustíte poklepáním myší na soubor __Words-1.3.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
+Program nyní spustíte :running_woman: poklepáním myší na soubor __Words-1.3.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
 
 Při prvním spuštění se na obrazovce se objeví dialog, který vás požádá o výběr jazyka pro který budete chtít stahovat výslovnost. Vyberte například __English (United Kingdom)__. Pokaždé když zadáte do slovníku nové slovíčko, tak pro něj slovník bude hledat anglickou výslovnost.
 
@@ -57,7 +57,7 @@ Dále je možné:
 
 ## 3. Kontakt
 
-Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové adrese :email: [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).
+Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové :email: adrese [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).
 
 ## 4. Spolupráce
 
