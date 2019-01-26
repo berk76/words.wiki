@@ -1,8 +1,8 @@
 # Program Words
 
-Když se moje dcera začala ve škole učit angličtinu, tak jsem pro ní vyrobil jednoduchý slovníček, ve kterém si zadává slovíčka a zařazuje si je do různých kategorií. Slovník pro každé slovíčko nebo větu stáhne z Googlu správnou výslovnost. Dcera je tak v učení slovíček zcela soběstačná.
+Když se moje dcera :heart: začala ve škole učit angličtinu, tak jsem pro ní vyrobil jednoduchý slovníček, ve kterém si zadává slovíčka a zařazuje si je do různých kategorií. Slovník pro každé slovíčko nebo větu stáhne z Googlu správnou výslovnost. Dcera je tak v učení slovíček zcela soběstačná :girl:.
 
-Třeba ten slovník pomůže i někomu dalšímu :smile:.
+Třeba ten slovník pomůže i někomu dalšímu :slightly_smiling_face:.
 
 ## 1. Jak aplikaci Words stáhnout a nainstalovat
 
@@ -40,7 +40,7 @@ Tímto způsobem můžete zadávat další slovíčka a řadit je do různých k
 
 ### 2.2 Učení slovíček
 
-Učení probíhá tak, že si školáček vybere kategorii kterou se chce učit. Na obrazovce se objeví české slovo a školáček ho řekne nahlas anglicky. Může a nemusí ho zkusit i napsat. Pak zmáčkne tlačítko __Show & Play__ a na obrazovce se objeví anglické slovíčko a zároveň se přehraje správná výslovnost. Školáček pak pokračuje na další slovíčko tlačítkem __Good__ pokud věděl správně, nebo tlačítkem __Wrong__ pokud udělal chybu. Slovník pak řadí slovíčka v kategoriích tak, aby na začátku byly slovíčka s horším skóre.
+Učení :mortar_board: probíhá tak, že si školáček vybere kategorii kterou se chce učit. Na obrazovce se objeví české slovo a školáček ho řekne nahlas anglicky. Může a nemusí ho zkusit i napsat. Pak zmáčkne tlačítko __Show & Play__ a na obrazovce se objeví anglické slovíčko a zároveň se přehraje správná výslovnost. Školáček pak pokračuje na další slovíčko tlačítkem __Good__ pokud věděl správně, nebo tlačítkem __Wrong__ pokud udělal chybu. Slovník pak řadí slovíčka v kategoriích tak, aby na začátku byly slovíčka s horším skóre.
 
 [[/gfx/Words.png|Main window]]
  
@@ -57,4 +57,8 @@ Dále je možné:
 
 ## 3. Kontakt
 
-Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové adrese [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).
+Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové adrese :email: [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).
+
+## 4. Spolupráce
+
+Pokud programujete a chtěli byste program rozšířit o nějakou vychytávku, tak jste vítání :octocat:. Udělejte si __Fork__ projektu a program upravte a odlaďte. Nakonec udělejte __Pull request__ a svojí úpravu v něm popište.
