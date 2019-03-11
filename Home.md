@@ -20,13 +20,13 @@ Pokud na počítači Java Runtime :coffee: nemáte už nainstalovaný, tak jej m
 
 ### 1.2 Stažení programu Words
 
-Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout aplikaci Words. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.5.0-RELEASE.jar__. Na disku počítače vytvořte adresář __Words__ a do něj nakopírujte stažený soubor __Words-1.5.0-RELEASE.jar__.
+Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout aplikaci Words. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.6.0-RELEASE.jar__. Na disku počítače vytvořte adresář __Words__ a do něj nakopírujte stažený soubor __Words-1.6.0-RELEASE.jar__.
 
 ## 2. Použití
 
 ### 2.1 První spuštění programu
 
-Program nyní spustíte :running_woman: poklepáním myší na soubor __Words-1.5.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
+Program nyní spustíte :running_woman: poklepáním myší na soubor __Words-1.6.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
 
 Při prvním spuštění se na obrazovce se objeví dialog, který vás požádá o výběr jazyka pro který budete chtít stahovat výslovnost. Vyberte například __English (United Kingdom)__. Pokaždé když zadáte do slovníku nové slovíčko, tak pro něj slovník bude hledat anglickou výslovnost.
 
