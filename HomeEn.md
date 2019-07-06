@@ -46,7 +46,7 @@ Learning :mortar_board: takes place by choosing a category to learn. The native 
  
 ### 2.3 Other options
 
-Dále je možné:
+Furthermore, it is possible to:
 
 * Search for words __Word - Find__
 * Enter new words __Word - Add...__
