@@ -57,7 +57,9 @@ Furthermore, it is possible to:
 
 ## 3. Contact
 
-If you encounter a problem that you do not know about, or a program error, you can contact the author at the following email :email: address [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).
+If you encounter a problem that you do not know about, or a program error, you can contact the author at the following email :email: address [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).  
+
+Follow us at Twitter: https://twitter.com/WordsVocabulary
 
 ## 4. Collaboration
 

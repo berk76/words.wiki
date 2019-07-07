@@ -57,7 +57,9 @@ Dále je možné:
 
 ## 3. Kontakt
 
-Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové :email: adrese [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).
+Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové :email: adrese [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).  
+
+Následujte nás na Twitteru: https://twitter.com/WordsVocabulary
 
 ## 4. Spolupráce
 
