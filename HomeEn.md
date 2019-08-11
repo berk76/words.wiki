@@ -20,13 +20,13 @@ If you do not already have Java Runtime :coffee: installed, you can download it 
 
 ### 1.2 Download Words
 
-If you have Java Runtime installed on your computer, you can download the Words application. In the [Releases menu](https://github.com/berk76/words/releases), download the latest version of the program, such as __Words-1.7.0-RELEASE.jar__. Create a __Words__ directory on your computer and copy the downloaded __Words-1.7.0-RELEASE.jar__ file to it.
+If you have Java Runtime installed on your computer, you can download the Words application. In the [Releases menu](https://github.com/berk76/words/releases), download the latest version of the program, such as __Words-1.8.0-RELEASE.jar__. Create a __Words__ directory on your computer and copy the downloaded __Words-1.8.0-RELEASE.jar__ file to it.
 
 ## 2. Use
 
 ### 2.1 Running the program for the first time
 
-To start :running_woman: the program, double-click the __Words-1.7.0-RELEASE.jar__ file as if you were running any other executable file.
+To start :running_woman: the program, double-click the __Words-1.8.0-RELEASE.jar__ file as if you were running any other executable file.
 
 When you first start up, a dialog will appear on the screen asking you to choose the language for which you want to download the pronunciation. For example, select __English (United Kingdom)__. Each time you enter a new vocabulary in the dictionary, the dictionary will search for English pronunciation.
 
