@@ -12,21 +12,19 @@ Program Words je program napsaný v Javě a běží na následujících operačn
 * Linux
 * MAC OS
 
-Aby bylo možné na počítači Words spustit tak je nutné nainstalovat Java Runtime.
+### 1.1 MS Windows
 
-### 1.1 Stažení a nainstalování Java Runtime
+Pokud na svém počítači používáte MS Windows, tak můžete stáhnout instalátor a program nainstalovat. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.9.0-RELEASE-Installer.exe__ 
 
-Pokud na počítači Java Runtime :coffee: nemáte už nainstalovaný, tak jej můžete stáhnout ze stránky firmy Oracle [zde](https://www.oracle.com/technetwork/java/javase/jre8-downloads-2133155.html). Nejprve v horní části na stránce zaškrtněte volbu __Accept License Agreement__ a pak vyberte verzi pro váš operační systém. Například pokud máte počítač s operačním systémem MS Windows, tak vyberete __jre-8u201-windows-x64.exe__. Po stažení Java Runtime spusťte instalaci a postupujte dle instrukcí.
 
-### 1.2 Stažení programu Words
+### 1.2 Ostatní operační systémy
 
-Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout aplikaci Words. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.8.0-RELEASE.jar__. Na disku počítače vytvořte adresář __Words__ a do něj nakopírujte stažený soubor __Words-1.8.0-RELEASE.jar__.
+Aby bylo možné na počítači Words spustit tak je nutné nainstalovat Java Runtime :coffee:. Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout aplikaci Words. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.9.0-RELEASE.jar__. Na disku počítače vytvořte adresář __Words__ a do něj nakopírujte stažený soubor __Words-1.9.0-RELEASE.jar__. Program nyní spustíte :running_woman: poklepáním myší na soubor __Words-1.9.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
+
 
 ## 2. Použití
 
 ### 2.1 První spuštění programu
-
-Program nyní spustíte :running_woman: poklepáním myší na soubor __Words-1.8.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
 
 Při prvním spuštění se na obrazovce se objeví dialog, který vás požádá o výběr jazyka pro který budete chtít stahovat výslovnost. Vyberte například __English (United Kingdom)__. Pokaždé když zadáte do slovníku nové slovíčko, tak pro něj slovník bude hledat anglickou výslovnost.
 
