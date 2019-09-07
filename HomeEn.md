@@ -12,21 +12,19 @@ Words is a Java program that runs on the following operating systems:
 * Linux
 * MAC OS
 
-In order to run Words on your computer, you must install the Java Runtime.
+### 1.1 MS Windows
 
-### 1.1 Download and install Java Runtime
+If you use MS Windows on your computer, you can download the installer and install the program. In the [Releases](https://github.com/berk76/words/releases) menu, download the latest version of the program - eg. __Words-1.9.0-RELEASE-Installer.exe__. The installer creates an icon on the desktop and launches the program.
 
-If you do not already have Java Runtime :coffee: installed, you can download it from Oracle's website [here](https://www.oracle.com/technetwork/java/javase/jre8-downloads-2133155.html). First, check the __Accept License Agreement__ option at the top of the page and then select the version for your operating system. For example, if you have a computer running MS Windows, you choose __jre-8u201-windows-x64.exe__. After downloading the Java Runtime, run the installation and follow the instructions.
+### 1.2 Other operating systems
 
-### 1.2 Download Words
+To run Words on your computer, you need to install Java Runtime :coffee:. If you have Java Runtime installed on your computer, you can download the Words application. In the [Releases menu](https://github.com/berk76/words/releases), download the latest version of the program, such as __Words-1.9.0-RELEASE.jar__. Create a __Words__ directory on your computer and copy the downloaded __Words-1.9.0-RELEASE.jar__ file to it.  
 
-If you have Java Runtime installed on your computer, you can download the Words application. In the [Releases menu](https://github.com/berk76/words/releases), download the latest version of the program, such as __Words-1.8.0-RELEASE.jar__. Create a __Words__ directory on your computer and copy the downloaded __Words-1.8.0-RELEASE.jar__ file to it.
+To start :running_woman: the program, double-click the __Words-1.9.0-RELEASE.jar__ file as if you were running any other executable file.
 
 ## 2. Use
 
 ### 2.1 Running the program for the first time
-
-To start :running_woman: the program, double-click the __Words-1.8.0-RELEASE.jar__ file as if you were running any other executable file.
 
 When you first start up, a dialog will appear on the screen asking you to choose the language for which you want to download the pronunciation. For example, select __English (United Kingdom)__. Each time you enter a new vocabulary in the dictionary, the dictionary will search for English pronunciation.
 

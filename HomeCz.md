@@ -14,12 +14,14 @@ Program Words je program napsaný v Javě a běží na následujících operačn
 
 ### 1.1 MS Windows
 
-Pokud na svém počítači používáte MS Windows, tak můžete stáhnout instalátor a program nainstalovat. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.9.0-RELEASE-Installer.exe__ 
+Pokud na svém počítači používáte MS Windows, tak můžete stáhnout instalátor a program nainstalovat. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.9.0-RELEASE-Installer.exe__. Instalátor vytvoří ikonu na ploše a spustí program. 
 
 
 ### 1.2 Ostatní operační systémy
 
-Aby bylo možné na počítači Words spustit tak je nutné nainstalovat Java Runtime :coffee:. Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout aplikaci Words. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.9.0-RELEASE.jar__. Na disku počítače vytvořte adresář __Words__ a do něj nakopírujte stažený soubor __Words-1.9.0-RELEASE.jar__. Program nyní spustíte :running_woman: poklepáním myší na soubor __Words-1.9.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
+Aby bylo možné na počítači Words spustit tak je nutné nainstalovat Java Runtime :coffee:. Pokud máte na počítači nainstalovaný Java Runtime, tak můžete stáhnout aplikaci Words. V menu [Releases](https://github.com/berk76/words/releases) stáhněte nejnovější verzi programu - např. __Words-1.9.0-RELEASE.jar__.  
+
+Na disku počítače vytvořte adresář __Words__ a do něj nakopírujte stažený soubor __Words-1.9.0-RELEASE.jar__. Program nyní spustíte :running_woman: poklepáním myší na soubor __Words-1.9.0-RELEASE.jar__ jako byste spouštěli jakýkoliv jiný spustitelný soubor.
 
 
 ## 2. Použití
