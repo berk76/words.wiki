@@ -20,7 +20,7 @@ If you use MS Windows on your computer, you can download the installer and insta
 
 To run Words on your computer, you need to install Java Runtime :coffee:. If you have Java Runtime installed on your computer, you can download the Words application. In the [Releases menu](https://github.com/berk76/words/releases), download the latest version of the program, such as __Words-1.9.0-RELEASE.jar__. Create a __Words__ directory on your computer and copy the downloaded __Words-1.9.0-RELEASE.jar__ file to it.  
 
-To start :running_woman: the program, double-click the __Words-1.9.0-RELEASE.jar__ file as if you were running any other executable file.
+To start :running_woman: the program, double-click the __Words-1.9.0-RELEASE.jar__ file as if you were running any other executable file. Alternatively you can run it from command line `java -jar Words-1.9.0-RELEASE.jar`.
 
 ## 2. Use
 
