@@ -14,13 +14,13 @@ Words is a Java program that runs on the following operating systems:
 
 ### 1.1 MS Windows
 
-If you use MS Windows on your computer, you can download the installer and install the program. In the [Releases](https://github.com/berk76/words/releases) menu, download the latest version of the program - eg. __Words-1.9.0-RELEASE-Installer.exe__. The installer creates an icon on the desktop and launches the program.
+If you use MS Windows on your computer, you can download the installer and install the program. In the [Releases](https://github.com/berk76/words/releases) menu, download the latest version of the program - eg. __Words-1.11.0-RELEASE-Installer.exe__. The installer creates an icon on the desktop and launches the program.
 
 ### 1.2 Other operating systems
 
-To run Words on your computer, you need to install Java Runtime :coffee:. If you have Java Runtime installed on your computer, you can download the Words application. In the [Releases menu](https://github.com/berk76/words/releases), download the latest version of the program, such as __Words-1.9.0-RELEASE.jar__. Create a __Words__ directory on your computer and copy the downloaded __Words-1.9.0-RELEASE.jar__ file to it.  
+To run Words on your computer, you need to install Java Runtime :coffee:. If you have Java Runtime installed on your computer, you can download the Words application. In the [Releases menu](https://github.com/berk76/words/releases), download the latest version of the program, such as __Words-1.11.0-RELEASE.jar__. Create a __Words__ directory on your computer and copy the downloaded __Words-1.11.0-RELEASE.jar__ file to it.  
 
-To start :running_woman: the program, double-click the __Words-1.9.0-RELEASE.jar__ file as if you were running any other executable file. Alternatively you can run it from command line `java -jar Words-1.9.0-RELEASE.jar`.
+To start :running_woman: the program, double-click the __Words-1.11.0-RELEASE.jar__ file as if you were running any other executable file. Alternatively you can run it from command line `java -jar Words-1.11.0-RELEASE.jar`.
 
 ## 2. Use
 
