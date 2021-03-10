@@ -57,8 +57,6 @@ Furthermore, it is possible to:
 
 If you encounter a problem that you do not know about, or a program error, you can contact the author at the following email :email: address [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).  
 
-Follow us at Twitter: [@WordsVocabulary](https://twitter.com/WordsVocabulary)
-
 ## 4. Collaboration
 
 If you are programming and want to add some gadgets to the program, then you are welcome :octocat:. Make a __Fork__ project and edit and debug the program. Finally, make __Pull request__ and describe your edit in it.
