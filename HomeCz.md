@@ -59,8 +59,6 @@ Dále je možné:
 
 Pokud narazíte na problém, se kterým si nebudete vědět rady, nebo na nějakou chybu programu, tak můžete kontaktovat autora na následující e-mailové :email: adrese [jaroslav.beran@gmail.com](mailto:jaroslav.beran@gmail.com).  
 
-Sledujte nás na Twitteru: [@WordsVocabulary](https://twitter.com/WordsVocabulary)
-
 ## 4. Spolupráce
 
 Pokud programujete a chtěli byste program rozšířit o nějakou vychytávku, tak jste vítání :octocat:. Udělejte si __Fork__ projektu a program upravte a odlaďte. Nakonec udělejte __Pull request__ a svojí úpravu v něm popište.
