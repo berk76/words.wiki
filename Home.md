@@ -2,5 +2,5 @@
 
 Please choose your language.
 
-* :czech_republic: [[Česky | HomeCz]]
-* :gb: [[English | HomeEn]]
+* :czech_republic: [Česky](https://berk76.github.io/words/cs/)
+* :gb: [English](https://berk76.github.io/words/en/)
